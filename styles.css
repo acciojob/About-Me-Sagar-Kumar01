@@ -1,1 +1,26 @@
+#maindiv{
+	width:100vw;
+	height:100vh;
+	display:flex;
+}
+#leftpart{
+	width:50%;
+	height:100%;
+	border:1px solid black;
+}
+#rightpart{
+	width:50%;
+	height:100%;
+	border:1px solid black;
+}
+#self{
+	width:100%;
+	height:40%;
+	border:1px solid black;
+	display:flex;
+}
+
+
+
+
 
